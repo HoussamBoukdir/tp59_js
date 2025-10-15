@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        function Personne(n,a){
+            this.nom=n;
+            this.age=a;
+            this.affiche=function () {
+                console.log(`nom=${this.nom}, age=${this.age}`)
+            }
+        }
+
+        let p1=new Personne("Ahmed", 21);
+        let p2=p1;
+        p2.nom="Nabil";
+        p2.affiche();//nom=Nabil, age=21
+        p1.affiche();//nom=Nabil, age=21
+    </script>
+</body>
+</html>
